@@ -1,4 +1,4 @@
-Welcome to the hydrabus hardware wiki!
+Welcome to the HydraBus hardware wiki!
 
 For more details on HydraBus hardware see official website:
 http://hydrabus.com/hydrabus-1-0-specifications/
